@@ -1,0 +1,30 @@
+{
+	"name": "lrgegg.com",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"deploy": "npm run build && wrangler pages deploy"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^9.0.0",
+		"@sveltejs/adapter-cloudflare": "^9.0.1",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.2",
+		"svelte": "^5.59.2",
+		"vite": "^8.4.0"
+	},
+	"dependencies": {
+		"@cloudflare/workers-types": "^5.20261129.1",
+		"dotenv": "^18.0.10",
+		"wrangler": "^4.169.1"
+	}
+}
