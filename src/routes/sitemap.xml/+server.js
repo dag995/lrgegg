@@ -5,9 +5,16 @@ export async function GET() {
     'https://www.lrgegg.com/about',
     'https://www.lrgegg.com/who',
     'https://www.lrgegg.com/services',
+    'https://www.lrgegg.com/services/photography',
+    'https://www.lrgegg.com/services/technical-drawings',
     'https://www.lrgegg.com/work',
     'https://www.lrgegg.com/contact',
     'https://www.lrgegg.com/blog',
+    'https://www.lrgegg.com/blog/lotus-elan',
+    'https://www.lrgegg.com/blog/lotus-elan/lotus-elan-diagrams',
+    'https://www.lrgegg.com/classic-mini',
+    'https://www.lrgegg.com/classic-mini/classic-mini-disk-brake-assembly',
+    'https://www.lrgegg.com/classic-mini/routine-maintenance'
   ]
 
 	return new Response(
@@ -22,7 +29,7 @@ export async function GET() {
 		>
 			${urls.map(u => `<url>
         <loc>${u}</loc>
-        <lastmod>2026-08-09T09:19:00+00:00</lastmod>
+        <lastmod>2026-11-29T09:00:00+00:00</lastmod>
         <image:image>
           <image:loc>https://www.lrgegg.com/images/placeholder.png</image:loc>
         </image:image>

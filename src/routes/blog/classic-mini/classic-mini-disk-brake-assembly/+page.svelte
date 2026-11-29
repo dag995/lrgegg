@@ -147,4 +147,7 @@
     margin: 20px 0 0;
     padding: 16px 12px 0;
   }
+  .container {
+    max-width:860px;
+  }
 </style>
