@@ -36,58 +36,9 @@
   .container {
     min-height:auto;
   }
-  .row {
-    max-width:1240px;
-    margin:0 auto;
-    padding:0;
-    display:flex;
-    width:100%;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap:2%;
-  }
-  .row .col-6 {
-    flex-grow:0;
-    margin:10px 0;
-    padding:0;
-    width:48%;
-    flex-basis:48%;
-  }
-  .row .col-4 {
-    flex-grow:0;
-    margin:10px 0;
-    padding:0;
-    width:31.3334%;
-    flex-basis:31.3334%;
-  }
   .d-middle {
     justify-content: center;
     display: flex;
     flex-direction: column;
-  }
-
-  @media (max-width: 781px) {
-    .row .col-4 {
-      flex-basis: 48%;
-    }
-  }
-  @media (max-width: 580px) {
-    .row .col-4 {
-      flex-basis: 100%;
-      gap:0;
-    }
-  }
-  @media (max-width: 781px) {
-    .row .col-4,
-    .row .col-6 {
-      flex-basis: 48%;
-    }
-  }
-  @media (max-width: 580px) {
-    .row .col-4,
-    .row .col-6 {
-      flex-basis: 100%;
-      gap:0;
-    }
   }
 </style>

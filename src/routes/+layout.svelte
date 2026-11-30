@@ -21,7 +21,7 @@
 	class="{(page.url.pathname).replace('/', '') === '' ? 'home' : (page.url.pathname).replace('/', '')}_page"
 	style="
 		min-height:100vh;
-		--theme-color: #0b3e40; 
+		--theme-color: #2D2DE8; 
 		--theme-red: #ffb757; 
 		--secondary-color: #062e4b; 
 		--background: #E6EEF4; 

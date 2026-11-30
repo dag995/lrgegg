@@ -2,20 +2,56 @@
 	<title>Automotive Restoration & Parts Specialists • LrgEgg</title>
 </svelte:head>
 
+<div class="row" style="max-width:100%;">
+  <div class="col-6">
+    <div style="padding:5em;height:100%; justify-content:center; display:flex; flex-direction:column;">
+      <h1>Automotive Restoration & Parts Specialists Support</h1>
+      <p>Over 10 years experience working directly for automotive restoration businesses.</p>
+      <p>Businesses who specialise in suppliyng restoration parts and workshop services focusing on a narrow range of specific models.</p>
+    </div>
+  </div>
+  <div class="col-6">
+    <img src="/images/home_01.jpg" alt="" title="" />
+  </div>
+</div>
+
+<div 
+  class="row bgBlue" 
+  style="max-width:100%;"
+>
+  <div class="col-6">
+    <div style="padding:5em;height:100%; justify-content:center; display:flex; flex-direction:column;">
+      <h2>LrgEgg Focus</h2>
+      <ul class="list">
+        <li>
+          <span>01</span> 
+          <span>Organise, structure and present product catalogues in a cohesive and coherent way</span>
+        </li>
+        <li>
+          <span>02</span> 
+          <span>Custom internal systems that better suit the specific nuances of a automative parts business</span>
+        </li>
+        <li>
+          <span>03</span> 
+          <span>Systems to support the day to day activities of a restoration & service workshop.</span>
+        </li>
+        <li>
+          <span>04</span> 
+          <span>Functions to better manage profit and margin erosion across a vast catelogue of parts.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="col-6" 
+    style="background:var(--theme-color) url('/images/home_02.jpg') no-repeat left bottom; background-size:150%;"
+  >
+
+  </div>
+
+</div>
+
 <div class="container mx-auto">
-
-  <h1>Automotive Restoration & Parts Specialists Support</h1>
-  <p>Over 10 years experience working directly for automotive restoration businesses.</p>
-  <p>Businesses who specialise in suppliyng restoration parts and workshop services focusing on a narrow range of specific models.</p>
-  <h2>LrgEgg Focus</h2>
-  <ol>
-    <li>Organise, structure and present product catalogues in a cohesive and coherent way</li>
-    <li>Custom internal systems that better suit the specific nuances of a automative parts business</li>
-    <li>Systems to support the day to day activities of a restoration & service workshop.</li>
-    <li>Functions to better manage profit and margin erosion across a vast catelogue of parts.</li>
-  </ol>
-
-  <hr />
 
   <div class="row">
     <div class="col-4">
@@ -78,47 +114,38 @@
 </div>
 
 <style>
+  .bgBlue {
+    background-color: var(--theme-color);
+    color:#FFF;
+  }
+  .bgBlue h2,
+  .bgBlue li {
+    color:#FFF;
+  }
+  ul.list {
+    list-style-type: none;
+    border-top:solid 1px #FFF;
+    margin:20px 0 0;
+    padding:0;
+  }
+  ul.list li {
+    border-bottom:solid 1px #FFF;
+    padding:20px 0;
+    display: flex;
+  }
+  ul.list li span:first-child {
+    width:20%;
+  }
+
   hr {
     margin:5vh 0;
   }
   h1 {
-    font-size:6rem;
-    font-size:clamp(8vw, 10vw, 180px);
-    margin-bottom:0;
+    font-size:clamp(3vw, 4vw, 80px);
+    margin:0;
   }
   h2 {
     margin:20px 0 0;
     padding:0;
-  }
-  .row {
-    max-width:1240px;
-    margin:0 auto;
-    padding:0;
-    display:flex;
-    width:100%;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap:2%;
-  }
-  .row .col-4 {
-    flex-grow:0;
-    margin:10px 0;
-    padding:0;
-  }
-  .row .col-4 {
-    width:31.3334%;
-    flex-basis:31.3334%;
-  }
-
-  @media (max-width: 781px) {
-    .row .col-4 {
-      flex-basis: 48%;
-    }
-  }
-  @media (max-width: 580px) {
-    .row .col-4 {
-      flex-basis: 100%;
-      gap:0;
-    }
   }
 </style>

@@ -1,13 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root :where(body),
 body {
 	background-color: #FFF;
-	background-color: #faf8f8;
   color:var(--theme-color);
 	font-weight: 400;
 	font-size: 1em;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Work Sans", sans-serif;
 	font-smooth: always;
 	outline: transparent;
 	line-height: normal;
@@ -24,9 +23,9 @@ a {
 }
 
 h1, h2, h3, h4, h5 {
-  font-family: "Bebas Neue", sans-serif;
-  line-height:0.8em;
+  font-family: "Work Sans", sans-serif;
   color:var(--theme-color);
+  font-weight:500;
 }
 
 .globalWrap {
@@ -40,11 +39,11 @@ h1, h2, h3, h4, h5 {
   min-height:70vh;
 }
 
-h1 { font-size: 3em; }
-h2 { font-size: 2.8em; }
-h3 { font-size: 2.4em; }
-h4 { font-size: 2.2em; }
-h5 { font-size: 1.6em; }
+h1 { font-size: 3rem; }
+h2 { font-size: 2.8rem; }
+h3 { font-size: 1.6rem; }
+h4 { font-size: 1.4rem; }
+h5 { font-size: 1.2rem; }
 
 h1 span {
   color: var(--theme-red);
@@ -157,3 +156,50 @@ select {
   background-color:#CCC;
   border: solid 1px #CCC;
 }
+
+  .row {
+    max-width:1240px;
+    margin:0 auto;
+    padding:0;
+    display:flex;
+    width:100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:2%;
+  }
+  .row .col-6,
+  .row .col-4,
+  .row .col-3 {
+    flex-grow:0;
+    margin:10px 0;
+    padding:0;
+    min-height:40vh;
+  }
+  .row .col-6 {
+    width:49%;
+    flex-basis:49%;
+  }
+  .row .col-4 {
+    width:31.3334%;
+    flex-basis:31.3334%;
+  }
+  .row .col-3 {
+    width:24%;
+    flex-basis:24%;
+  }
+
+  @media (max-width: 781px) {
+    .row .col-3,
+    .row .col-6,
+    .row .col-4 {
+      flex-basis: 48%;
+    }
+  }
+  @media (max-width: 580px) {
+    .row .col-3,
+    .row .col-6,
+    .row .col-4 {
+      flex-basis: 100%;
+      gap:0;
+    }
+  }

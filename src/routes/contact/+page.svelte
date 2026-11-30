@@ -42,28 +42,4 @@
     padding:10px 0;
     border-bottom:solid 1px #CCC;
   }
-  .row {
-    max-width:1240px;
-    margin:0 auto;
-    padding:0;
-    display:flex;
-    width:100%;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap:2%;
-  }
-  .row .col-6 {
-    flex-grow:0;
-    margin:10px 0;
-    padding:0;
-    width:48%;
-    flex-basis:48%;
-  }
-  .row .col-3 {
-    flex-grow:0;
-    margin:10px 0;
-    padding:0;
-    width:24%;
-    flex-basis:24%;
-  }
 </style>
